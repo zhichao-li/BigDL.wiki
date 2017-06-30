@@ -24,6 +24,6 @@ pip3 install BigDL==0.1.1rc1  # for Python 3.n
 >>> from bigdl.nn.layer import *
 >>> linear = Linear(2, 3)
 creating: createLinear
->>> continue your experiment.
+>>> continue your experiment....
 
 ```
