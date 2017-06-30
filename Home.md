@@ -16,6 +16,10 @@ pip3 install BigDL==0.1.1rc1  # for Python 3.n
 ```
 4. Launch Python and create an  Linear layer to verify is install successfully.
 ```
-init_engine()
-linear = Linear(2, 3)
+>>> from bigdl.util.common import *
+>>> init_engine()
+>>> import bigdl.version
+>>> bigdl.version.__version__
+'0.1.1rc1'
+
 ```
