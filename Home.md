@@ -8,7 +8,7 @@ You can run the following commands to install and play with BigDL locally.
 tar -zxvf spark-2.1.0-bin-hadoop2.7.tgz
 export SPARK_HOME=path to spark-2.1.0-bin-hadoop2.7
 ```
-3. Install BigDL 0.1.1 release via pip (we tested this on pip 0.9.1)
+3. Install BigDL 0.1.1 release via pip (we tested this on pip 9.0.1)
 ```
 pip install --upgrade pip
 pip install BigDL==0.1.1rc0     # for Python 2.7
@@ -20,7 +20,7 @@ pip3 install BigDL==0.1.1rc0  # for Python 3.n
 >>> init_engine()
 >>> import bigdl.version
 >>> bigdl.version.__version__
-'0.1.1rc1'
+'0.1.1rc0'
 >>> from bigdl.nn.layer import *
 >>> linear = Linear(2, 3)
 creating: createLinear
